@@ -1,0 +1,17 @@
+Return-Path: <bounce-mailer@example-payroll-notify.invalid>
+Received: from relay-04.example-mta.invalid (relay-04.example-mta.invalid [198.51.100.44])
+    by mx.meridian-fintech.invalid with ESMTPS id SIM01A9F
+    for <finance-user@meridian-fintech.invalid>; Fri, 01 Jan 2027 09:14:22 +0000
+From: "Meridian Accounts Payable" <ap-update@example-payroll-notify.invalid>
+To: <finance-user@meridian-fintech.invalid>
+Subject: Urgent Invoice Batch #4092 - Review Required
+Authentication-Results: mx.meridian-fintech.invalid;
+    spf=fail (sender IP is 198.51.100.44) smtp.mailfrom=example-payroll-notify.invalid;
+    dkim=none;
+    dmarc=fail header.from=example-payroll-notify.invalid
+
+[SYNTHETIC LAB SAMPLE — NOT A REAL EMAIL]
+Triage notes:
+- Display name spoofs Finance/AP while envelope and header domains do not match meridian-fintech.invalid.
+- SPF and DMARC failures with no DKIM signature indicate a spoofed or unauthorized relay.
+- Next step in full lab: inspect attachment/link in isolated browser and correlate against proxy logs.

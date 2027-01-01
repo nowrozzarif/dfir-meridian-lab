@@ -1,0 +1,9 @@
+﻿artifact_id,artifact_name,source_host,collected_utc,tool,sha256_or_status,custodian,notes
+DFIR-01,volatile_memory_dump,fin-wks-04,PENDING_VM,WinPmem / LiME,PENDING_ACQUISITION,Nowroz Bin Alam Zarif,Order of volatility #1
+DFIR-02,network_pcap_traffic,lab-tap,PENDING_VM,Wireshark / tcpdump,PENDING_ACQUISITION,Nowroz Bin Alam Zarif,Order of volatility #2
+DFIR-03,linux_and_endpoint_logs,lnx-gw-01,PENDING_VM,journald / syslog,PENDING_ACQUISITION,Nowroz Bin Alam Zarif,Order of volatility #3
+DFIR-04,windows_registry_and_execution_artifacts,fin-wks-04,PENDING_VM,KAPE / Eric Zimmerman Tools,PENDING_ACQUISITION,Nowroz Bin Alam Zarif,Order of volatility #4
+DFIR-05,browser_history_and_downloads,fin-wks-04,PENDING_VM,Browser Forensics,PENDING_ACQUISITION,Nowroz Bin Alam Zarif,Order of volatility #5
+DFIR-06,phishing_email_and_headers,mail-sim,PENDING_VM,Email Header Analyzer / CyberChef,PENDING_ACQUISITION,Nowroz Bin Alam Zarif,Order of volatility #6
+DFIR-07,forensic_disk_image,fin-wks-04,PENDING_VM,FTK Imager / dd / dc3dd,PENDING_ACQUISITION,Nowroz Bin Alam Zarif,Order of volatility #7
+DFIR-08,suspicious_malware_binary,flare-vm,PENDING_VM,DIE / PEStudio / capa,NO_LIVE_MALWARE_STORED,Nowroz Bin Alam Zarif,Order of volatility #8 (metadata/isolated lab stub only)
